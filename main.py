@@ -44,7 +44,7 @@ iv_str = "3YwwKFZ7aG0uhcZJ"
 
 if __name__ == "__main__":
     print("--- AES Response Decryptor ---")
-    user_key = input("Enter the key (t): ").strip()
+    user_key = "TERA@BAAP-hu$BSDMK@555"
     
     result = decrypt_payload(data_to_decrypt, iv_str, user_key)
     
